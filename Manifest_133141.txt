@@ -1,0 +1,13 @@
+======================================
+       EXPRESS CARGO LOGISTICS        
+======================================
+No Resi    : 133141
+Tanggal    : 2026-01-18
+Jenis      : Elektronik (+Asuransi)
+Tujuan     : Zona Kota
+Layanan    : Reguler
+Berat      : 2.0 kg
+Status     : Pending
+--------------------------------------
+TOTAL BIAYA: Rp28.400,00
+======================================

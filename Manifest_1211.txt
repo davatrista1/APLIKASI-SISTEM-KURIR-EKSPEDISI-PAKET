@@ -1,0 +1,143 @@
+======================================
+       EXPRESS CARGO LOGISTICS        
+======================================
+No Resi    : 1211
+Tanggal    : 2026-01-16
+Jenis      : Elektronik (+Asuransi)
+Tujuan     : Zona Kota
+Layanan    : Express
+Berat      : 30.0 kg
+Status     : Pending
+--------------------------------------
+TOTAL BIAYA: Rp82.000,00
+======================================
+======================================
+       EXPRESS CARGO LOGISTICS        
+======================================
+No Resi    : 1301
+Tanggal    : 2026-01-16
+Jenis      : Elektronik (+Asuransi)
+Tujuan     : Zona Kota
+Layanan    : Express
+Berat      : 30.0 kg
+Status     : Pending
+--------------------------------------
+TOTAL BIAYA: Rp78.500,00
+======================================
+======================================
+       EXPRESS CARGO LOGISTICS        
+======================================
+No Resi    : 1302
+Tanggal    : 2026-01-16
+Jenis      : Elektronik (+Asuransi)
+Tujuan     : Zona Kota
+Layanan    : Express
+Berat      : 30.0 kg
+Status     : Pending
+--------------------------------------
+TOTAL BIAYA: Rp80.000,00
+======================================
+======================================
+       EXPRESS CARGO LOGISTICS        
+======================================
+No Resi    : 1303
+Tanggal    : 2026-01-16
+Jenis      : Elektronik (+Asuransi)
+Tujuan     : Zona Kota
+Layanan    : Express
+Berat      : 30.0 kg
+Status     : Pending
+--------------------------------------
+TOTAL BIAYA: Rp83.750,00
+======================================
+======================================
+       EXPRESS CARGO LOGISTICS        
+======================================
+No Resi    : 1304
+Tanggal    : 2026-01-16
+Jenis      : Elektronik (+Asuransi)
+Tujuan     : Zona Kota
+Layanan    : Express
+Berat      : 30.0 kg
+Status     : Pending
+--------------------------------------
+TOTAL BIAYA: Rp85.000,00
+======================================
+======================================
+       EXPRESS CARGO LOGISTICS        
+======================================
+No Resi    : 1305
+Tanggal    : 2026-01-16
+Jenis      : Elektronik (+Asuransi)
+Tujuan     : Zona Kota
+Layanan    : Express
+Berat      : 30.0 kg
+Status     : Pending
+--------------------------------------
+TOTAL BIAYA: Rp79.250,00
+======================================
+======================================
+       EXPRESS CARGO LOGISTICS        
+======================================
+No Resi    : 1306
+Tanggal    : 2026-01-16
+Jenis      : Elektronik (+Asuransi)
+Tujuan     : Zona Kota
+Layanan    : Express
+Berat      : 30.0 kg
+Status     : Pending
+--------------------------------------
+TOTAL BIAYA: Rp81.000,00
+======================================
+======================================
+       EXPRESS CARGO LOGISTICS        
+======================================
+No Resi    : 1307
+Tanggal    : 2026-01-16
+Jenis      : Elektronik (+Asuransi)
+Tujuan     : Zona Kota
+Layanan    : Express
+Berat      : 30.0 kg
+Status     : Pending
+--------------------------------------
+TOTAL BIAYA: Rp86.500,00
+======================================
+======================================
+       EXPRESS CARGO LOGISTICS        
+======================================
+No Resi    : 1308
+Tanggal    : 2026-01-16
+Jenis      : Elektronik (+Asuransi)
+Tujuan     : Zona Kota
+Layanan    : Express
+Berat      : 30.0 kg
+Status     : Pending
+--------------------------------------
+TOTAL BIAYA: Rp77.000,00
+======================================
+======================================
+       EXPRESS CARGO LOGISTICS        
+======================================
+No Resi    : 1309
+Tanggal    : 2026-01-16
+Jenis      : Elektronik (+Asuransi)
+Tujuan     : Zona Kota
+Layanan    : Express
+Berat      : 30.0 kg
+Status     : Pending
+--------------------------------------
+TOTAL BIAYA: Rp88.000,00
+======================================
+======================================
+       EXPRESS CARGO LOGISTICS        
+======================================
+No Resi    : 1310
+Tanggal    : 2026-01-16
+Jenis      : Elektronik (+Asuransi)
+Tujuan     : Zona Kota
+Layanan    : Express
+Berat      : 30.0 kg
+Status     : Pending
+--------------------------------------
+TOTAL BIAYA: Rp82.250,00
+======================================

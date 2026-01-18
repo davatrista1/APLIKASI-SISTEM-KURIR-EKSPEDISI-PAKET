@@ -1,0 +1,13 @@
+======================================
+       EXPRESS CARGO LOGISTICS        
+======================================
+No Resi    : 1221
+Tanggal    : 2026-01-17
+Jenis      : Makanan
+Tujuan     : Zona Kota
+Layanan    : Reguler
+Berat      : 3.0 kg
+Status     : Pending
+--------------------------------------
+TOTAL BIAYA: Rp16.000,00
+======================================
